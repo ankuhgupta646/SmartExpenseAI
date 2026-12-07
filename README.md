@@ -18,4 +18,4 @@ Smart Expense Tracker with AI-Powered Financial Insights  SmartExpenseAI is an i
 ![Monthly Reports](Screenshots/Monthly-Reports.png)
 
 ### 6. Recurring Expenses
-![Recurring Expenses](Screenshots/Recurring Expenses.png)
+![Recurring Expenses](Screenshots/Recurring-Expenses.png)
