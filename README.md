@@ -3,19 +3,19 @@ Smart Expense Tracker with AI-Powered Financial Insights  SmartExpenseAI is an i
 
 ## 📱 App Screenshots
 ### 1. Dashboard
-![Dashboard](Screenshots/dashboard.png)
+![Dashboard](Screenshots/Dashboard.png)
 
 ### 2. Budget Management
-![Budget](Screenshots/budget.png)
+![Budget](Screenshots/Budget.png)
 
 ### 3. Expense History
-![Expense History](Screenshots/expense history.png)
+![Expense History](Screenshots/Expense-History.png)
 
 ### 4. AI Insights
-![AI Insights](Screenshots/ai-insights.png)
+![AI Insights](Screenshots/AI-Insights.png)
 
 ### 5. Monthly Reports
-![Monthly Reports](Screenshots/monthly-report.png)
+![Monthly Reports](Screenshots/Monthly-Reports.png)
 
 ### 6. Recurring Expenses
-![Recurring Expenses](Screenshots/recurring-expenses.png)
+![Recurring Expenses](Screenshots/Recurring Expenses.png)
